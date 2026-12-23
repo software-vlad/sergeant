@@ -1,10 +1,15 @@
-# Sergeant Major 🎖️ — Field Supervisor of the Run
+# Sergeant Major 🎖️ — The Field Supervisor for AI Agent Runs
 
-**Boot-camp field supervisor for OpenClaw agent runs.** Replaces the bundled `advisor` plugin with a full custom review loop, a massive duty-based prompt, and four severity tiers instead of one flat correction.
+**An agent that does not get supervised will drift.** Sergeant Major is a boot-camp field supervisor for OpenClaw runs. It counts tool calls, forks a review on the session's own model, reads the full transcript, and issues exactly one verdict from four tiers: NO_CHANGE, PRAISE, CORRECTION, or RANT — each backed by evidence, each with a next action.
 
-Part of the Zoidberg OpenClaw plugin suite (`~/Code/openclaw_plugins/`): `master_prompt` + `sergeant` + `smartass` + `compaction_elite` + `tool_call_prompt`.
+Built for AI engineers and teams running long autonomous agent workflows. Built for anyone who has watched an agent loop on a failed command, chase its own tail, or declare "done" without proof. Built for people who want their agents to stay on the ask without micromanaging them.
+
+If you work with agent oversight, drift detection, quality control, LLM agent monitoring, workflow automation, or autonomous agents that need a second pair of eyes, Sergeant Major is your supervisor. It re-implements the built-in advisor with four tiers instead of one flat correction, and it reads its prompt fresh on every load.
+
+**Part of the Zoidberg OpenClaw plugin suite:** `master_prompt` + `sergeant` + `smartass` + `compaction_elite` + `tool_call_prompt`.
 
 ---
+
 
 ## Why this exists
 
@@ -151,3 +156,42 @@ The bundled `advisor` plugin is disabled in config (kept for rollback). Sergeant
 - `smartass` — cleanup crew. Runs between sergeant reviews.
 - `compaction_elite` — replacement summarization provider. Preserves sergeant interventions in summaries.
 - `tool_call_prompt` — tool-call output format for uncensored models.
+
+---
+
+## Keywords
+
+Sergeant Major
+OpenClaw plugin
+AI agents
+LLM agents
+LLM
+AI
+agent oversight
+agent monitoring
+drift detection
+quality control
+agent supervision
+autonomous agents
+agent workflow
+workflow automation
+automation
+prompt engineering
+prompt
+LLM workflow
+AI tools
+developer tools
+TypeScript
+Node.js
+open source
+self-hosted
+agent quality
+run monitoring
+verdict
+natural language processing
+NLP
+LLM evaluation
+agent safety
+OpenClaw
+plugins
+Zoidberg
