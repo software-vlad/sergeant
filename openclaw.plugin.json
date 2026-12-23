@@ -1,0 +1,14 @@
+{
+  "id": "sergeant",
+  "name": "Sergeant Major",
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "everyToolCalls": { "type": "number", "minimum": 0, "maximum": 1000 },
+      "everyMinutes": { "type": "number", "minimum": 0, "maximum": 1440 },
+      "reasoningEffort": { "type": "string", "enum": ["off", "low", "medium", "high"], "default": "low" }
+    }
+  }
+}
